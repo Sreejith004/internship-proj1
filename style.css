@@ -1,0 +1,36 @@
+ h1{
+     color:#F59E0B;
+     background-color:#0F172A;
+     height: 80px;
+     width: 200px;
+    }
+body{
+        background-image:url(spot.jpg); 
+    }
+    
+p{
+        color:black;
+    }
+
+img{
+    margin-right: 70px;
+    margin-left: 60px;
+    }
+            
+hr{
+    background-color:#0F172A;
+    height: 10px;
+        }
+a{
+    color: rgb(0, 0, 0);
+    margin-right: 15px;
+    }
+button{
+    background-color: red;
+    color:blue;
+    
+    }
+td{
+    color: #F59E0B;
+    height: 10px;
+}
